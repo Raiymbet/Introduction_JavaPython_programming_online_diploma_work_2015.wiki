@@ -1,0 +1,1 @@
+Welcome to the Introduction_JavaPython_programming_online_diploma_work_2015 wiki!
